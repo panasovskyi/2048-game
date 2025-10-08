@@ -21,7 +21,7 @@ The player moves tiles around a **4×4 grid** and merges tiles with the same val
 
 1. **Clone the repository**
 
-   - git clone https://github.com/your-username/2048-game.git
+   - git clone https://github.com/panasovskyi/2048-game
    - cd 2048-game
 
 2. **Install dependencies**
